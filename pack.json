@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "id": "seira",
+  "order": 1,
+  "accent": "#E8A848",
+  "assetBase": ".",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "avatar.png",
+      "parts/face_base.png"
+    ],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.14,
+      "offsetY": 7.0
+    },
+    "eyeGaze": {
+      "irisX": 7.5,
+      "irisUpY": 5.5,
+      "irisDownY": 5.5,
+      "pupilX": 8.5,
+      "pupilUpY": 6.0,
+      "pupilDownY": 6.0,
+      "highlightMainX": 4.5,
+      "highlightMainY": 3.5,
+      "highlightSubX": 3.0,
+      "highlightSubY": 2.5
+    }
+  },
+  "license": "All-Rights-Reserved",
+  "i18n": {
+    "ja": {
+      "name": "清原星羅",
+      "studioTitle": "清原星羅 Studio",
+      "tagline": "金メッシュ＆ピンクインナー · 34パーツLive2Dリグ",
+      "featureHint": "二段揺れ髪・プリーツスカート物理・6層AIUEOリップシンク・キラキラ瞳",
+      "keywords": "清原星羅 せいら seira ギャル 制服 カーディガン 金メッシュ ピンクインナー"
+    },
+    "en": {
+      "name": "Seira Kiyohara",
+      "studioTitle": "Seira Studio",
+      "tagline": "Golden-Brown Eyes & Dual-Mesh Hair · 34 Parts",
+      "featureHint": "Coupled hair physics, pleated skirt sway, 6-layer AIUEO lip-sync & starry eyes",
+      "keywords": "seira kiyohara school cardigan blonde highlight pink inner hair"
+    },
+    "zh-CN": {
+      "name": "清原星罗",
+      "studioTitle": "清原星罗 Studio",
+      "tagline": "金挑染＆粉内染制服少女 · 34 件精拆模型",
+      "featureHint": "双段发丝物理、百褶裙摆动、六层 AIUEO 口型与星光瞳孔",
+      "keywords": "清原星罗 seira 制服 针织开衫 金挑染 粉内染"
+    },
+    "zh-TW": {
+      "name": "清原星羅",
+      "studioTitle": "清原星羅 Studio",
+      "tagline": "金挑染＆粉內染制服少女 · 34 件精拆模型",
+      "featureHint": "雙段髮絲物理、百褶裙擺動、六層 AIUEO 口型與星光瞳孔",
+      "keywords": "清原星羅 seira 制服 針織開衫 金挑染 粉內染"
+    },
+    "ko": {
+      "name": "키요하라 세이라",
+      "studioTitle": "세이라 Studio",
+      "tagline": "골드 메쉬 & 핑크 이너 헤어 · 34파츠",
+      "featureHint": "이중 머리 물리, 플리츠 스커트 흔들림, 6레이어 AIUEO 립싱크",
+      "keywords": "세이라 seira 교복 가디건 골드 메쉬 핑크 이너"
+    }
+  }
+}

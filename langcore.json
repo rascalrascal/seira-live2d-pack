@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "name": {
+    "ja": "清原星羅 キャラクターパック",
+    "en": "Seira Kiyohara Character Pack",
+    "zh-CN": "清原星罗 角色包"
+  },
+  "author": "Seira Studio",
+  "license": "All-Rights-Reserved",
+  "characters": [
+    {
+      "pack": "pack.json"
+    }
+  ]
+}
