@@ -14,20 +14,20 @@
   },
   "render": {
     "bangsShadow": {
-      "alpha": 0.14,
-      "offsetY": 7.0
+      "alpha": 0.16,
+      "offsetY": 10.0
     },
     "eyeGaze": {
-      "irisX": 7.5,
-      "irisUpY": 5.5,
-      "irisDownY": 5.5,
-      "pupilX": 8.5,
-      "pupilUpY": 6.0,
-      "pupilDownY": 6.0,
-      "highlightMainX": 4.5,
-      "highlightMainY": 3.5,
-      "highlightSubX": 3.0,
-      "highlightSubY": 2.5
+      "irisX": 10.0,
+      "irisUpY": 7.5,
+      "irisDownY": 7.5,
+      "pupilX": 11.5,
+      "pupilUpY": 8.0,
+      "pupilDownY": 8.0,
+      "highlightMainX": 6.0,
+      "highlightMainY": 4.5,
+      "highlightSubX": 4.0,
+      "highlightSubY": 3.2
     }
   },
   "license": "All-Rights-Reserved",
@@ -35,36 +35,36 @@
     "ja": {
       "name": "清原星羅",
       "studioTitle": "清原星羅 Studio",
-      "tagline": "金メッシュ＆ピンクインナー · 34パーツLive2Dリグ",
-      "featureHint": "二段揺れ髪・プリーツスカート物理・6層AIUEOリップシンク・キラキラ瞳",
+      "tagline": "金メッシュ＆ピンクインナー · 43パーツ高精細HDリグ",
+      "featureHint": "独立3D鼻視差・二重線＆下まつ毛・二段揺れ髪・6層AIUEOリップシンク",
       "keywords": "清原星羅 せいら seira ギャル 制服 カーディガン 金メッシュ ピンクインナー"
     },
     "en": {
       "name": "Seira Kiyohara",
       "studioTitle": "Seira Studio",
-      "tagline": "Golden-Brown Eyes & Dual-Mesh Hair · 34 Parts",
-      "featureHint": "Coupled hair physics, pleated skirt sway, 6-layer AIUEO lip-sync & starry eyes",
+      "tagline": "Golden-Brown Eyes & Dual-Mesh Hair · 43-Part HD Rig",
+      "featureHint": "3D nose parallax, eyelid crease & lower lashes, coupled hair physics & 6-layer AIUEO",
       "keywords": "seira kiyohara school cardigan blonde highlight pink inner hair"
     },
     "zh-CN": {
       "name": "清原星罗",
       "studioTitle": "清原星罗 Studio",
-      "tagline": "金挑染＆粉内染制服少女 · 34 件精拆模型",
-      "featureHint": "双段发丝物理、百褶裙摆动、六层 AIUEO 口型与星光瞳孔",
+      "tagline": "金挑染＆粉内染制服少女 · 43 件高精拆模型",
+      "featureHint": "独立 3D 鼻部视差、双眼皮与下睫毛、双段发丝物理与六层 AIUEO 口型",
       "keywords": "清原星罗 seira 制服 针织开衫 金挑染 粉内染"
     },
     "zh-TW": {
       "name": "清原星羅",
       "studioTitle": "清原星羅 Studio",
-      "tagline": "金挑染＆粉內染制服少女 · 34 件精拆模型",
-      "featureHint": "雙段髮絲物理、百褶裙擺動、六層 AIUEO 口型與星光瞳孔",
+      "tagline": "金挑染＆粉內染制服少女 · 43 件高精拆模型",
+      "featureHint": "獨立 3D 鼻部視差、雙眼皮與下睫毛、雙段髮絲物理與六層 AIUEO 口型",
       "keywords": "清原星羅 seira 制服 針織開衫 金挑染 粉內染"
     },
     "ko": {
       "name": "키요하라 세이라",
       "studioTitle": "세이라 Studio",
-      "tagline": "골드 메쉬 & 핑크 이너 헤어 · 34파츠",
-      "featureHint": "이중 머리 물리, 플리츠 스커트 흔들림, 6레이어 AIUEO 립싱크",
+      "tagline": "골드 메쉬 & 핑크 이너 헤어 · 43파츠 고화질 HD",
+      "featureHint": "독립 3D 코 시차, 쌍꺼풀 & 아래 속눈썹, 이중 머리 물리, 6레이어 AIUEO",
       "keywords": "세이라 seira 교복 가디건 골드 메쉬 핑크 이너"
     }
   }
